@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/clipboard"
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/clipboard"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 func fakeTool(t *testing.T, name, script string) (string, []string) {

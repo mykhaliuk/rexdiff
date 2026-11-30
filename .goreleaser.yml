@@ -30,15 +30,15 @@ release:
 # The release workflow gives GITHUB_TOKEN write access for Casks/rexdiff.rb.
 homebrew_casks:
   - repository:
-      owner: rednafi
+      owner: mykhaliuk
       name: rexdiff
       branch: master
     directory: Casks
-    homepage: https://github.com/rednafi/rexdiff
+    homepage: https://github.com/mykhaliuk/rexdiff
     description: Review the changes of a coding agent in Rex
     commit_author:
-      name: Redowan Delowar
-      email: redowan.nafi@gmail.com
+      name: Volodymyr Mykhaliuk
+      email: 18505201+mykhaliuk@users.noreply.github.com
     commit_msg_template: "Casks: rexdiff {{ .Tag }}"
     # Brew runs cask steps in a sandbox, with a fake HOME. So the cask
     # cannot add the Rex action. The caveat tells the user to do it.

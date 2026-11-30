@@ -15,7 +15,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/rednafi/rexdiff/internal/proc"
+	"github.com/mykhaliuk/rexdiff/internal/proc"
 )
 
 // Commit is a commit in the history of HEAD.

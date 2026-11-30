@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 var manyFiles = testgit.NewFixture(func(tb testing.TB, dir string) {

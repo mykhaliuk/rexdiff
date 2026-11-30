@@ -14,8 +14,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/rex"
 )
 
 // init.lua loads rexdiff.lua with the settings. rexdiff.lua loads

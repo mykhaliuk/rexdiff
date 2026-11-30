@@ -12,10 +12,10 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
 
-	"github.com/rednafi/rexdiff/diff"
-	"github.com/rednafi/rexdiff/internal/search"
-	"github.com/rednafi/rexdiff/internal/termtext"
-	"github.com/rednafi/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/diff"
+	"github.com/mykhaliuk/rexdiff/internal/search"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/rex"
 )
 
 type overlayKind int

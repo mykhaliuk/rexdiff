@@ -9,7 +9,7 @@ import (
 	"charm.land/bubbles/v2/key"
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/rednafi/rexdiff/vcs"
+	"github.com/mykhaliuk/rexdiff/vcs"
 )
 
 const commitTimeout = 10 * time.Second

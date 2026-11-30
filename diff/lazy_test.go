@@ -10,7 +10,7 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rednafi/rexdiff/diff"
+	"github.com/mykhaliuk/rexdiff/diff"
 )
 
 // checkLazy reads lines from last to first, so no line relies on earlier ones.

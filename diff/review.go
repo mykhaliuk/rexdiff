@@ -3,7 +3,7 @@ package diff
 import (
 	"strings"
 
-	"github.com/rednafi/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
 )
 
 // Review returns the comments as text for a coding agent. The text has no

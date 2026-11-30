@@ -15,8 +15,8 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/rednafi/rexdiff/internal/editor"
-	"github.com/rednafi/rexdiff/internal/proc"
+	"github.com/mykhaliuk/rexdiff/internal/editor"
+	"github.com/mykhaliuk/rexdiff/internal/proc"
 )
 
 func (m *model) launchEditor(path string, line int) tea.Cmd {

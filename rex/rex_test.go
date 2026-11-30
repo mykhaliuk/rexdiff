@@ -16,9 +16,9 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/rex"
 )
 
 func client(t *testing.T, body string) (*rex.Client, string) {

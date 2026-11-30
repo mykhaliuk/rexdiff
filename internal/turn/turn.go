@@ -6,7 +6,7 @@ package turn
 import (
 	"slices"
 
-	"github.com/rednafi/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/rex"
 )
 
 type state int

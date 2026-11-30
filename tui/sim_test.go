@@ -34,9 +34,9 @@ import (
 	"github.com/charmbracelet/x/ansi"
 	"github.com/dlclark/regexp2/v2"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/vcs"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/vcs"
 )
 
 func TestMain(m *testing.M) {

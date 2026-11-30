@@ -6,7 +6,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/rednafi/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
 )
 
 func FuzzPlain(f *testing.F) {

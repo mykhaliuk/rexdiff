@@ -8,7 +8,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/rednafi/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
 )
 
 // Comment is a review note on a line range of one side of a file. It keeps

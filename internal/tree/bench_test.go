@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/tree"
+	"github.com/mykhaliuk/rexdiff/internal/tree"
 )
 
 func BenchmarkBuild(b *testing.B) {

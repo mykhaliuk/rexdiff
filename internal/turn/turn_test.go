@@ -3,8 +3,8 @@ package turn_test
 import (
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/turn"
-	"github.com/rednafi/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/internal/turn"
+	"github.com/mykhaliuk/rexdiff/rex"
 )
 
 var (

@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
-	"github.com/rednafi/rexdiff/vcs"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/vcs"
 )
 
 // fakeTool prints calls[args], or fails with "unexpected call".

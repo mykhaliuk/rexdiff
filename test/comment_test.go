@@ -12,7 +12,7 @@ import (
 
 	"github.com/charmbracelet/x/vt"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 const review = "a.go:4 (removed)\n-\treturn 1\nhi"

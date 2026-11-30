@@ -8,8 +8,8 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rednafi/rexdiff/internal/diffview"
-	"github.com/rednafi/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/internal/diffview"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
 )
 
 // lineNumColor is bright black in the ANSI palette.

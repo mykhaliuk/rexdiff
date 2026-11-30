@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/vcs"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/vcs"
 )
 
 // newWatcher has already called Changed once. Its clock never moves, so

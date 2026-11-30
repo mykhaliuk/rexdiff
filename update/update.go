@@ -25,14 +25,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rednafi/rexdiff/internal/proc"
-	"github.com/rednafi/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/internal/proc"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
 )
 
 // latestURL can be overridden with REXDIFF_LATEST_URL.
-const latestURL = "https://api.github.com/repos/rednafi/rexdiff/releases/latest"
+const latestURL = "https://api.github.com/repos/mykhaliuk/rexdiff/releases/latest"
 
-const modulePath = "github.com/rednafi/rexdiff/cmd/rexdiff"
+const modulePath = "github.com/mykhaliuk/rexdiff/cmd/rexdiff"
 
 // Sizes are in bytes.
 const (

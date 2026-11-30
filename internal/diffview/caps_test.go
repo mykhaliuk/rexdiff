@@ -9,7 +9,7 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rednafi/rexdiff/internal/diffview"
+	"github.com/mykhaliuk/rexdiff/internal/diffview"
 )
 
 func newHighlighter(path, src string) *diffview.Highlighter {

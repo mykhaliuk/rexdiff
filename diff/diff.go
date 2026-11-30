@@ -6,7 +6,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/rednafi/rexdiff/internal/diffview"
+	"github.com/mykhaliuk/rexdiff/internal/diffview"
 )
 
 // Kind is the kind of a rendered row.
