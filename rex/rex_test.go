@@ -211,10 +211,15 @@ func TestEvents(t *testing.T) {
 
 func TestNew(t *testing.T) {
 	t.Parallel()
-	for _, env := range [][]string{nil, {"REX_SESSION=S", "REX_SESSION="}} {
+	for _, env := range [][]string{nil, {"REX_SESSION=S", "REX_SESSION="}, {"REX_BLOCK=block:b", "REX_BLOCK="}} {
 		if c, ok := rex.New(env); c != nil || ok {
 			t.Errorf("New(%q) outside Rex = %+v, %t, want nil, false", env, c, ok)
 		}
+	}
+	// Newer Rex versions set only REX_BLOCK.
+	env := []string{"REX_BLOCK=block:b"}
+	if c, ok := rex.New(env); !ok || c.Block() != "block:b" {
+		t.Errorf("New(%q) = %+v, %t, want the block block:b", env, c, ok)
 	}
 }
 
