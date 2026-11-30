@@ -211,15 +211,31 @@ func TestEvents(t *testing.T) {
 
 func TestNew(t *testing.T) {
 	t.Parallel()
-	for _, env := range [][]string{nil, {"REX_SESSION=S", "REX_SESSION="}, {"REX_BLOCK=block:b", "REX_BLOCK="}} {
+	for _, env := range [][]string{nil, {"REX_SESSION=S", "REX_SESSION="}} {
 		if c, ok := rex.New(env); c != nil || ok {
 			t.Errorf("New(%q) outside Rex = %+v, %t, want nil, false", env, c, ok)
 		}
 	}
-	// Newer Rex versions set only REX_BLOCK.
-	env := []string{"REX_BLOCK=block:b"}
-	if c, ok := rex.New(env); !ok || c.Block() != "block:b" {
-		t.Errorf("New(%q) = %+v, %t, want the block block:b", env, c, ok)
+}
+
+func TestNewBlockSelectsSession(t *testing.T) {
+	t.Parallel()
+	dir := t.TempDir()
+	testgit.Script(t, dir, "rex", `printf "%s\n" "$*" >> "${0%/*}/calls"`)
+	env := []string{"PATH=/usr/bin:/bin", "REX_BLOCK=block:b", "REX_BIN_DIR=" + dir}
+	c, ok := rex.New(env)
+	if !ok {
+		t.Fatalf("New(%q) = %+v, false, want a client", env, c)
+	}
+	if err := c.Focus(t.Context(), "block:pi"); err != nil {
+		t.Fatal(err)
+	}
+	b, err := os.ReadFile(filepath.Join(dir, "calls"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if want := "api call -s block:b "; !strings.HasPrefix(string(b), want) {
+		t.Errorf("calls = %q, want a call that starts with %q", b, want)
 	}
 }
 
