@@ -8,7 +8,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/rednafi/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/rex"
 )
 
 type member struct {

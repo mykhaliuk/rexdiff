@@ -22,7 +22,7 @@ import (
 	"github.com/charmbracelet/x/vt"
 	"github.com/creack/pty"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 var buildDev = sync.OnceValues(func() (string, error) {

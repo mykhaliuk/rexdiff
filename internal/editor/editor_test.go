@@ -4,7 +4,7 @@ import (
 	"os/exec"
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/editor"
+	"github.com/mykhaliuk/rexdiff/internal/editor"
 )
 
 func TestCommands(t *testing.T) {

@@ -10,9 +10,9 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/rednafi/rexdiff/internal/clipboard"
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/internal/clipboard"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/rex"
 )
 
 // maxSend is in bytes. Rex limits one paste to about 64 KB, so

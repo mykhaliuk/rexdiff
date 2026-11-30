@@ -6,7 +6,7 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rednafi/rexdiff/diff"
+	"github.com/mykhaliuk/rexdiff/diff"
 )
 
 // longLine returns n bytes that the Java lexer is slow on.

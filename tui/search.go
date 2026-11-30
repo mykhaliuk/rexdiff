@@ -9,8 +9,8 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/rednafi/rexdiff/internal/search"
-	"github.com/rednafi/rexdiff/vcs"
+	"github.com/mykhaliuk/rexdiff/internal/search"
+	"github.com/mykhaliuk/rexdiff/vcs"
 )
 
 // Time limits for a code search. After grepBudget, the search shows the

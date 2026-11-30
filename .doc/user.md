@@ -6,13 +6,13 @@ on lines and send the comments to the agent.
 ## 1. Install
 
 ```sh
-brew tap rednafi/rexdiff https://github.com/rednafi/rexdiff
-brew trust rednafi/rexdiff
+brew tap mykhaliuk/rexdiff https://github.com/mykhaliuk/rexdiff
+brew trust mykhaliuk/rexdiff
 brew install --cask rexdiff
 rexdiff install
 ```
 
-With Go, use `go install github.com/rednafi/rexdiff/cmd/rexdiff@latest`, then run
+With Go, use `go install github.com/mykhaliuk/rexdiff/cmd/rexdiff@latest`, then run
 `rexdiff install`.
 
 ## 2. Open rexdiff

@@ -15,9 +15,9 @@ import (
 	"github.com/charmbracelet/x/ansi"
 	"github.com/yuin/goldmark/util"
 
-	"github.com/rednafi/rexdiff/diff"
-	"github.com/rednafi/rexdiff/internal/termtext"
-	"github.com/rednafi/rexdiff/vcs"
+	"github.com/mykhaliuk/rexdiff/diff"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/vcs"
 )
 
 // markdownRenderer caches the last renderer, because creating one is

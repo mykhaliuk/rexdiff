@@ -10,10 +10,10 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/rex"
-	"github.com/rednafi/rexdiff/update"
-	"github.com/rednafi/rexdiff/vcs"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/update"
+	"github.com/mykhaliuk/rexdiff/vcs"
 )
 
 // appName is also the label that rexdiff gives its own Rex block.

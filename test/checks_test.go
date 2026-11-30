@@ -4,7 +4,7 @@ import (
 	"regexp"
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 // TestPRManyChecks checks that the PR tab counts every check, not only the

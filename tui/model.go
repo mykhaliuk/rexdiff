@@ -17,13 +17,13 @@ import (
 	tea "charm.land/bubbletea/v2"
 	uv "github.com/charmbracelet/ultraviolet"
 
-	"github.com/rednafi/rexdiff/diff"
-	"github.com/rednafi/rexdiff/internal/termtext"
-	"github.com/rednafi/rexdiff/internal/turn"
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/rex"
-	"github.com/rednafi/rexdiff/update"
-	"github.com/rednafi/rexdiff/vcs"
+	"github.com/mykhaliuk/rexdiff/diff"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/internal/turn"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/update"
+	"github.com/mykhaliuk/rexdiff/vcs"
 )
 
 type tab int

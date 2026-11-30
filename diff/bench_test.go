@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rednafi/rexdiff/diff"
+	"github.com/mykhaliuk/rexdiff/diff"
 )
 
 func benchFile(n, edit int) (oldText, newText string) {

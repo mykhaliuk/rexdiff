@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 // repoFixture has one commit on main and one on feat, which is checked

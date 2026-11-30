@@ -3,7 +3,7 @@ package diffview_test
 import (
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/diffview"
+	"github.com/mykhaliuk/rexdiff/internal/diffview"
 )
 
 // Escape must keep the joiners and variation selectors that emoji need.

@@ -7,8 +7,8 @@ import (
 	"slices"
 	"time"
 
-	"github.com/rednafi/rexdiff/diff"
-	"github.com/rednafi/rexdiff/internal/proc"
+	"github.com/mykhaliuk/rexdiff/diff"
+	"github.com/mykhaliuk/rexdiff/internal/proc"
 )
 
 // After an update, rexdiff restarts in the same terminal. The old process

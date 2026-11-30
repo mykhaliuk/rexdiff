@@ -10,7 +10,7 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rednafi/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
 )
 
 // EachLine applies f to each LF-separated line of s.

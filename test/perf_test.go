@@ -25,7 +25,7 @@ import (
 
 	"github.com/charmbracelet/x/vt"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 const quietDelay = 1200 * time.Millisecond

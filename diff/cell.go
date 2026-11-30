@@ -6,8 +6,8 @@ import (
 
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/rednafi/rexdiff/internal/diffview"
-	"github.com/rednafi/rexdiff/internal/termtext"
+	"github.com/mykhaliuk/rexdiff/internal/diffview"
+	"github.com/mykhaliuk/rexdiff/internal/termtext"
 )
 
 // Cell reports the source character at 0-based column x of screen line

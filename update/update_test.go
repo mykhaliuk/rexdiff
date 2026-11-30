@@ -20,9 +20,9 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/update"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/update"
 )
 
 func mkdir(t *testing.T, dir string) string {

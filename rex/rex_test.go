@@ -16,9 +16,9 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/rednafi/rexdiff/internal/testgit"
-	"github.com/rednafi/rexdiff/internal/xctx"
-	"github.com/rednafi/rexdiff/rex"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/xctx"
+	"github.com/mykhaliuk/rexdiff/rex"
 )
 
 func client(t *testing.T, body string) (*rex.Client, string) {
@@ -215,6 +215,27 @@ func TestNew(t *testing.T) {
 		if c, ok := rex.New(env); c != nil || ok {
 			t.Errorf("New(%q) outside Rex = %+v, %t, want nil, false", env, c, ok)
 		}
+	}
+}
+
+func TestNewBlockSelectsSession(t *testing.T) {
+	t.Parallel()
+	dir := t.TempDir()
+	testgit.Script(t, dir, "rex", `printf "%s\n" "$*" >> "${0%/*}/calls"`)
+	env := []string{"PATH=/usr/bin:/bin", "REX_BLOCK=block:b", "REX_BIN_DIR=" + dir}
+	c, ok := rex.New(env)
+	if !ok {
+		t.Fatalf("New(%q) = %+v, false, want a client", env, c)
+	}
+	if err := c.Focus(t.Context(), "block:pi"); err != nil {
+		t.Fatal(err)
+	}
+	b, err := os.ReadFile(filepath.Join(dir, "calls"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if want := "api call -s block:b "; !strings.HasPrefix(string(b), want) {
+		t.Errorf("calls = %q, want a call that starts with %q", b, want)
 	}
 }
 

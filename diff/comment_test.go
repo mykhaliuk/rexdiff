@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rednafi/rexdiff/diff"
-	"github.com/rednafi/rexdiff/internal/proc"
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/diff"
+	"github.com/mykhaliuk/rexdiff/internal/proc"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 func comment(path string, side diff.Side, oldText, newText, text string) diff.Comment {

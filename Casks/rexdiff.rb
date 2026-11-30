@@ -5,17 +5,17 @@ cask "rexdiff" do
   on_macos do
     on_arm do
       sha256 "f09deac578a5a8090a77ab8948b48f7469e6d88dfd15830e4ba48eef45e8b245"
-      url "https://github.com/rednafi/rexdiff/releases/download/v#{version}/rexdiff-v#{version}-darwin-arm64.tar.gz"
+      url "https://github.com/mykhaliuk/rexdiff/releases/download/v#{version}/rexdiff-v#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
       sha256 "bd6c1b91a0040350bf792796c2f8cda742f5f30f0c0e979e08519d4d5d2c8a94"
-      url "https://github.com/rednafi/rexdiff/releases/download/v#{version}/rexdiff-v#{version}-darwin-amd64.tar.gz"
+      url "https://github.com/mykhaliuk/rexdiff/releases/download/v#{version}/rexdiff-v#{version}-darwin-amd64.tar.gz"
     end
   end
 
   name "rexdiff"
   desc "Review the changes of a coding agent in Rex"
-  homepage "https://github.com/rednafi/rexdiff"
+  homepage "https://github.com/mykhaliuk/rexdiff"
 
   livecheck do
     skip "Auto-generated on release."

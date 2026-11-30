@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This is a fork of [rednafi/rexdiff](https://github.com/rednafi/rexdiff). The original author is [Redowan Delowar](https://github.com/rednafi).**
+> Releases, updates and the Homebrew cask of this fork come from this repository.
+
 <div align="center">
   <img src=".asset/logo.svg" alt="rexdiff logo" width="160">
   <h1>rexdiff</h1>
@@ -6,8 +10,8 @@
     Think <a href="https://github.com/persiyanov/herdr-reviewr">herdr-reviewr</a>, but for Rex.
   </p>
   <p>
-    <a href="https://github.com/rednafi/rexdiff/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/rednafi/rexdiff?style=flat-square&color=e8409a"></a>
-    <a href="https://github.com/rednafi/rexdiff/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/rednafi/rexdiff/ci.yml?branch=master&style=flat-square&label=ci"></a>
+    <a href="https://github.com/mykhaliuk/rexdiff/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/mykhaliuk/rexdiff?style=flat-square&color=e8409a"></a>
+    <a href="https://github.com/mykhaliuk/rexdiff/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mykhaliuk/rexdiff/ci.yml?branch=master&style=flat-square&label=ci"></a>
     <img alt="macOS" src="https://img.shields.io/badge/macOS-arm64%20%7C%20amd64-8b4cf7?style=flat-square">
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-ff5a3c?style=flat-square"></a>
   </p>
@@ -43,8 +47,8 @@
 ## Install
 
 ```sh
-brew tap rednafi/rexdiff https://github.com/rednafi/rexdiff
-brew trust rednafi/rexdiff
+brew tap mykhaliuk/rexdiff https://github.com/mykhaliuk/rexdiff
+brew trust mykhaliuk/rexdiff
 brew install --cask rexdiff
 rexdiff install
 ```

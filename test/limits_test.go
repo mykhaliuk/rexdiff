@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rednafi/rexdiff/internal/proc"
-	"github.com/rednafi/rexdiff/internal/testgit"
+	"github.com/mykhaliuk/rexdiff/internal/proc"
+	"github.com/mykhaliuk/rexdiff/internal/testgit"
 )
 
 func fastImport(t *testing.T, repo, stream string) {
