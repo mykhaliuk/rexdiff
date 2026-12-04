@@ -4,6 +4,10 @@
 //	rexdiff [flags] [repo]
 //	rexdiff install
 //	rexdiff uninstall
+//	rexdiff ctl COMMAND [ARGS]
+//
+// ctl lets a coding agent read and change the comments of a running
+// rexdiff. Run "rexdiff ctl -h" for its commands.
 package main
 
 import (
@@ -68,6 +72,7 @@ func usageError(err error) error {
 const usage = `usage: rexdiff [flags] [repo]
        rexdiff install
        rexdiff uninstall
+       rexdiff ctl COMMAND [ARGS]   (see rexdiff ctl -h)
 
 flags:
 `
@@ -83,6 +88,8 @@ func run(ctx context.Context, env, args []string, stdout, stderr io.Writer) erro
 			return install(ctx, env, bin, args[1:], stdout, stderr)
 		case "uninstall":
 			return uninstall(ctx, env, args[1:], stdout, stderr)
+		case "ctl":
+			return runCtl(ctx, env, args[1:], os.Stdin, stdout, stderr)
 		}
 	}
 	f, err := parseFlags(args, env, stderr)

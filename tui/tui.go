@@ -91,6 +91,9 @@ func Run(ctx context.Context, o Options) (resume string, err error) {
 	}
 	program := tea.NewProgram(&m, tea.WithContext(ctx), tea.WithEnvironment(env))
 	var wg sync.WaitGroup
+	if serve := serveCtl(ctx, o, program, m.log.Warn); serve != nil {
+		wg.Go(serve)
+	}
 	if o.Rex != nil {
 		// Events returns only when ctx is done, and then returns its
 		// cause, so the error can be ignored.

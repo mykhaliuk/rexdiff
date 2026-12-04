@@ -10,6 +10,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
+	"github.com/mykhaliuk/rexdiff/ctl"
 	"github.com/mykhaliuk/rexdiff/internal/clipboard"
 	"github.com/mykhaliuk/rexdiff/internal/xctx"
 	"github.com/mykhaliuk/rexdiff/rex"
@@ -198,12 +199,20 @@ func (m *model) onSent(msg sentMsg) {
 	m.sends--
 	if msg.err != nil {
 		m.flashCopy(msg.err.Error())
+		if msg.reply != nil {
+			msg.reply <- ctl.Response{Error: msg.err.Error()}
+		}
 		return
 	}
 	m.clearComments(msg.sent)
 	m.lastSent = msg.agent.Block
 	sent := plural(len(msg.sent), "comment")
 	m.flash(fmt.Sprintf("sent %s to %s", sent, msg.agent.Name))
+	if msg.reply != nil {
+		msg.reply <- ctl.Response{Sent: &ctl.Sent{
+			Agent: msg.agent.Name, Block: msg.agent.Block, Comments: len(msg.sent),
+		}}
+	}
 }
 
 func (m *model) startSend() tea.Cmd {

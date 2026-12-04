@@ -98,11 +98,12 @@ type Comments struct {
 // Len returns the number of comments.
 func (cs *Comments) Len() int { return len(cs.items) }
 
-// Add adds c and gives it a new ID.
-func (cs *Comments) Add(c Comment) {
+// Add adds c, gives it a new ID and returns the ID.
+func (cs *Comments) Add(c Comment) int {
 	cs.last++
 	c.ID = cs.last
 	cs.items = append(cs.items, &c)
+	return c.ID
 }
 
 // Delete removes the comment with the given ID, if there is one.

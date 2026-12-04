@@ -54,3 +54,32 @@ rexdiff install
 ```
 
 Then press <kbd>Shift</kbd>+<kbd>Cmd</kbd>+<kbd>R</kbd> next to an agent.
+
+## Comments from an agent
+
+A coding agent can comment in a running rexdiff, as you do, with
+`rexdiff ctl`. The comments stay in that rexdiff only: you see them in the
+diff, and you or the agent can change, remove or send them.
+
+```sh
+rexdiff ctl info                          # the repository and the changed files
+rexdiff ctl add a.go:3-4 "Merge these lines."
+rexdiff ctl add -old a.go:7 "Why remove this?"
+rexdiff ctl list                          # the comments and their IDs
+rexdiff ctl edit 1 "Merge these two lines."
+rexdiff ctl edit -lines 5-6 1
+rexdiff ctl rm 2
+rexdiff ctl send -to agent                # as the send key
+```
+
+An agent can also open rexdiff itself, in a pane beside its own, and
+comment at once: ctl waits up to `-wait` (10s) for rexdiff to start.
+
+```sh
+rex split -b "$REX_BLOCK" --focus=false --label rexdiff --cwd "$PWD" -- rexdiff --agent "$REX_BLOCK"
+rexdiff ctl add a.go:3 "Check this."
+```
+
+Each command prints JSON. A text of `-` reads stdin. ctl selects the
+rexdiff of the repository of the current directory; `-block` selects
+another one. Run `rexdiff ctl -h` for all commands.

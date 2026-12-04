@@ -17,6 +17,7 @@ import (
 	tea "charm.land/bubbletea/v2"
 	uv "github.com/charmbracelet/ultraviolet"
 
+	"github.com/mykhaliuk/rexdiff/ctl"
 	"github.com/mykhaliuk/rexdiff/diff"
 	"github.com/mykhaliuk/rexdiff/internal/termtext"
 	"github.com/mykhaliuk/rexdiff/internal/turn"
@@ -429,6 +430,7 @@ type (
 		agent rex.Agent
 		sent  map[int]string
 		err   error
+		reply chan<- ctl.Response // nil unless a ctl call sends
 	}
 	grepMsg struct {
 		gen  int
@@ -657,6 +659,8 @@ func (m *model) handleMsg(msg tea.Msg) tea.Cmd {
 		cmd = m.onAgents(msg)
 	case sentMsg:
 		m.onSent(msg)
+	case ctlMsg:
+		cmd = m.onCtl(msg)
 	case eventMsg:
 		cmd = m.onEvent(rex.Event(msg))
 	case prMsg:
