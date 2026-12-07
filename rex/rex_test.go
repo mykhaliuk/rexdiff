@@ -218,24 +218,27 @@ func TestNew(t *testing.T) {
 	}
 }
 
-func TestNewBlockSelectsSession(t *testing.T) {
+// Rex 0.1.0-preview.23 and later set REX_BLOCK but not REX_SESSION, and rex
+// takes the block ID for -s.
+func TestNewWithoutSession(t *testing.T) {
 	t.Parallel()
 	dir := t.TempDir()
-	testgit.Script(t, dir, "rex", `printf "%s\n" "$*" >> "${0%/*}/calls"`)
-	env := []string{"PATH=/usr/bin:/bin", "REX_BLOCK=block:b", "REX_BIN_DIR=" + dir}
+	testgit.Script(t, dir, "rex", `printf "%s\n" "$*" >> "${0%/*}/calls"
+echo '{"blocks":[]}'`)
+	env := []string{"PATH=/usr/bin:/bin", "REX_BLOCK=block:self", "REX_BIN_DIR=" + dir}
 	c, ok := rex.New(env)
-	if !ok {
-		t.Fatalf("New(%q) = %+v, false, want a client", env, c)
+	if !ok || c.Block() != "block:self" {
+		t.Fatalf("New(%q) = %+v, %t, want a client for block:self", env, c, ok)
 	}
-	if err := c.Focus(t.Context(), "block:pi"); err != nil {
-		t.Fatal(err)
+	if _, err := c.Agents(t.Context()); err != nil {
+		t.Fatalf("Agents: %v", err)
 	}
-	b, err := os.ReadFile(filepath.Join(dir, "calls"))
+	calls, err := os.ReadFile(filepath.Join(dir, "calls"))
 	if err != nil {
 		t.Fatal(err)
 	}
-	if want := "api call -s block:b "; !strings.HasPrefix(string(b), want) {
-		t.Errorf("calls = %q, want a call that starts with %q", b, want)
+	if want := "api call -s block:self session.list_blocks {}\n"; !strings.Contains(string(calls), want) {
+		t.Errorf("rex calls = %q, want %q among them", calls, want)
 	}
 }
 
